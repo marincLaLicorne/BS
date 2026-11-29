@@ -756,9 +756,10 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 }
 
 .insta_comment .insta_infoProfile {
-	width: 310px;
+	width: 270px;
 	height: fit-content;
 	align-self: center;
+	font-size: 13px;
 }
 
 .insta_comment .insta_pseudo {
@@ -774,7 +775,7 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 	border: 4px solid var(--neutralDarker);
 	width: 80px;
 	height: 80px;
-	margin: 0 20px;
+	margin: 0 10px;
 	overflow: hidden;
 	border-radius: 50%;
 	padding: 4px;
@@ -809,7 +810,7 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 	border-radius: 5px;
 	color: var(--textColor);
 	width: 350px;
-	height: 580px;
+	height: fit-content;
 	overflow: hidden;
 }
 
@@ -831,6 +832,7 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 	background: #e6d7cf8c;
 	margin: 0 3px;
 	border-radius: 5px;
+	cursor: pointer;
 	&.reel_actif {
 	background: #e6d7cf;
 	}
@@ -844,6 +846,7 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 	width: 50px;
 	height: 50px;
 	border-radius: 50%;
+	cursor: pointer;
 	}
 
 	.reel_handle {
@@ -851,36 +854,56 @@ liste a:hover { /* A DEBUG AVEC LE DEGRADE ICI */
 	align-content: center;
 	padding: 0 15px;
 	font-size: 13px;
+	cursor: pointer;
+
+		i {
+			font-size: 15px;
+		}
+	}
 
 	i {
-		font-size: 15px;
-	}
-	}
-
-	i {
-	font-size: 30px;
-	align-self: center;
-	color : #e6d7cf;
+		font-size: 30px;
+		align-self: center;
+		color : #e6d7cf;
+		cursor: pointer;
 	}
 }
 
 .reel_com {
 	display: flex;
+	gap: 5px;
+  	margin: 10px;
 
 	div {
 	width: 75%;
 	border: 1px solid var(--neutralDarker);
 	border-radius: 10px;
-	padding: 11px 20px;
+	padding: 8px 20px;
 	font-size: 16px;
 	font-family: 'Open sans', sans-serif;
 	margin: 10px;
+	background: var(--neutral);
 	}
 
 	i {
-	font-size: 25px;
+	font-size: 23px;
 	align-self: center;
-	margin: 0 7px;
+	cursor: pointer;
+	background: var(--textColor);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+		&:hover {
+			background: var(--gradient);
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+		}
+
+		&.bi-heart:hover:before{
+			content: '\F415';	
+		}
+		&.send:hover:before{
+			content: '\F6B9';
+		}
 	}
 
 }
