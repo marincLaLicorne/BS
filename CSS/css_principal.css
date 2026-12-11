@@ -2728,7 +2728,7 @@ a.sceditor-button {
 }
 
 input:is([name="subject"]) { /*DEBUG SUBJECT*/
-  width: 85%;
+  width: 85%!important;
 }
 
 /* ============= PART X : Page de connexion  ============= */ 
