@@ -2009,6 +2009,10 @@ a.forumtitle { /* On rends le lien esthétiquement plaisant */
 	white-space: nowrap;
 	vertical-align: bottom;
 	color: var(--accentSec);
+
+	span[style] {
+	    color: inherit !important;
+	}
 }
 
 .topic-type { /* Tag note, annonce, global */
