@@ -2013,6 +2013,11 @@ a.forumtitle { /* On rends le lien esthétiquement plaisant */
 	span[style] {
 	    color: inherit !important;
 	}
+	&:has(span[style*="#00FF00"]):before {
+	    content: "✦";
+	    color: var(--accentSecDark);
+	}
+
 }
 
 .topic-type { /* Tag note, annonce, global */
@@ -2720,6 +2725,10 @@ a.sceditor-button {
 
 .sceditor-container textarea:focus {
 	outline: none !important
+}
+
+input:is([name="subject"]) { /*DEBUG SUBJECT*/
+  width: 85%;
 }
 
 /* ============= PART X : Page de connexion  ============= */ 
