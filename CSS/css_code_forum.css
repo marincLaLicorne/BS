@@ -14,7 +14,8 @@
 /* IIX. Module de traduction */ 
 /* IX. Présentation et chronologie */ 
 /* X. Générateurs */
-/* XI. DEBUG */
+/* XI. Autolisting */
+/* XII. DEBUG*/
 
 
 /* ============= PART I : Elément globaux ============= */ 
@@ -1508,6 +1509,54 @@ txt:before {
 #bottin_miniCard, #bottin_bigCard {
 	margin: 10px;
 }
+
+/* ============= PART XI : AUTOLISTING ============= */
+.autoRow {
+	display: flex;
+	min-height: 50px;
+	margin-bottom: 8px;
+
+	.topictitle {
+		max-width: 380px;
+	}
+}
+
+.autoStatut {
+	height: auto;
+	width: 12px;
+	background: var(--neutralDark);
+	border-radius: 8px 0 0 8px;
+	margin-right: 5px;
+
+	&.archived {
+		background: var(--neutralLight);
+	}
+	&.todo {
+		background: var(--accentClr);
+	}
+	&.done {
+		background: var(--neutralDark);
+	}
+}
+
+.autoMainInfo {
+	height: auto;
+	align-content: center;
+	padding: 5px 10px;
+	width: 415px;
+	background: var(--neutralDark);
+}
+
+.autoLast {
+	font-size: 12px;
+	text-align: center;
+	align-content: center;
+	width: 170px;
+	background: var(--neutralDark);
+	border-radius: 0 8px 8px 0;
+}
+
+.autoMainInfo img { display: none; }
 
 /* ============= PART XII : DEBUG ============= */ 
 
